@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kishore-anbalagan/leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/kishore-anbalagan/leetcode/tree/master/0322-coin-change) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kishore-anbalagan/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/kishore-anbalagan/leetcode/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/kishore-anbalagan/leetcode/tree/master/0912-sort-an-array) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/kishore-anbalagan/leetcode/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kishore-anbalagan/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0264-ugly-number-ii](https://github.com/kishore-anbalagan/leetcode/tree/master/0264-ugly-number-ii) |
+| [0322-coin-change](https://github.com/kishore-anbalagan/leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/kishore-anbalagan/leetcode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kishore-anbalagan/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -251,4 +253,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/kishore-anbalagan/leetcode/tree/master/0075-sort-colors) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/kishore-anbalagan/leetcode/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/kishore-anbalagan/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/kishore-anbalagan/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
