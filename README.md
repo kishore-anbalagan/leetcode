@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/kishore-anbalagan/leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/kishore-anbalagan/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kishore-anbalagan/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kishore-anbalagan/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/kishore-anbalagan/leetcode/tree/master/0206-reverse-linked-list) |
+| [0342-power-of-four](https://github.com/kishore-anbalagan/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kishore-anbalagan/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0342-power-of-four](https://github.com/kishore-anbalagan/leetcode/tree/master/0342-power-of-four) |
 ## Stack
 |  |
 | ------- |
